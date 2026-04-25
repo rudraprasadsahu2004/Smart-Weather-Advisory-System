@@ -30,33 +30,7 @@ Full-stack weather intelligence app with Flask + FastAPI + MySQL (XAMPP).
 4. Copy-paste the entire contents of `database.sql`
 5. Click **Go** — database and tables are created!
 
----
 
-## 🚀 Run the App (Windows)
-
-### Option A — Double-click (easiest)
-```
-Double-click START.bat
-```
-Two terminal windows open automatically + browser launches.
-
-### Option B — Manual (two PowerShell windows)
-
-**Window 1 — FastAPI:**
-```powershell
-cd "C:\path\to\rudras-app-v2"
-uvicorn fastapi_weather:app --host 0.0.0.0 --port 8001 --reload
-```
-
-**Window 2 — Flask:**
-```powershell
-cd "C:\path\to\rudras-app-v2"
-python flask_app.py
-```
-
-Then open: **http://localhost:5000**
-
----
 
 ## 📁 Project Structure
 
@@ -99,26 +73,3 @@ rudras-app-v2/
 | `GET /health` | Health check (shows DB status) |
 | `GET /docs` | Swagger interactive API docs |
 
----
-
-## ⚠️ Troubleshooting
-
-| Problem | Fix |
-|---|---|
-| `TemplateNotFound: index.html` | Make sure `index.html` is inside `templates/` folder |
-| DB not connecting | Start MySQL in XAMPP first, run `database.sql` in phpMyAdmin |
-| Port in use | Run `START.bat` — it auto-kills old processes |
-| `ModuleNotFoundError: pymysql` | Run `pip install pymysql` |
-| Weather not loading | Check internet — Open-Meteo needs connection |
-
----
-
-## 📦 Install Dependencies
-
-```powershell
-pip install -r requirements.txt
-```
-
----
-
-Made with ❤️ by **Rudra** · Open-Meteo API · Chart.js · MySQL/XAMPP
